@@ -1,4 +1,5 @@
 * Port to Java 8
+* Better documentation (Wiki)
 * Better handling of exceptions (too many throws in too many classes at the moment)
 * Further testing of styling
 * Spell checking (Javadoc and code)
