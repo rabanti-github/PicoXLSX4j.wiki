@@ -9,7 +9,7 @@ PicoXLSX is a port of [PicoXLSX for C#](https://github.com/rabanti-github/PicoXL
 * Pure usage of standard JRE
 
 # Requirements
-PicoXLSX4j was created with Java 7. But Java 8 may also work with minor or no changes. However, this was not tested yet. This will be implemented with a later release.<br>
+PicoXLSX4j was created with Java 8 an is fully compatible to Java 7<br>
 The only requirement for development is a current JDK and JRE to run.
 
 # Installation
