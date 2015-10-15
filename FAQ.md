@@ -23,7 +23,7 @@
 **A:** Yes, there is no limitation, except the memory of your system.<br>
 
 **Q:** Can PicoXLSX4j also be used on mobile platforms like Android ?<br>
-**A:** Probably not. A standard JRE is needed. Android uses the Java syntax but uses a different runtime. A port may be possible but not planned yet.<br>
+**A:** Probably not. A standard JRE is needed. Android apps are written in a Java syntax but uses a different runtime. A port may be possible but not planned yet.<br>
 
 **Q:** Is it possible to use the standard Excel formulas?<br>
 **A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or more easy yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
