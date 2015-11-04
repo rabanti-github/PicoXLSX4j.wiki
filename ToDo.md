@@ -1,9 +1,9 @@
 * Better documentation (Wiki)
-* Better handling of exceptions (too many throws in too many classes at the moment)
 * Further testing of styling
 * Spell checking (Javadoc and code)
-* Adding more features like joining of cells
+* Adding more features like <strike>joining of cells</strike> Autofilter or hidden cells
 * Consideration: Change numeric types from int, double and float to int double and long
 * Changing of the (intermediate) string based XML generation approach to a pure document approach
 * Keeping library in sync with [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)
 * <strike>Port to Java 8</strike> (OK, 13.10.2015)
+* <strike>Better handling of exceptions (too many throws in too many classes at the moment)</strike> (OK, 04.11.2015)
