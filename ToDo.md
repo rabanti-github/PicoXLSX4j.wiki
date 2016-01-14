@@ -2,7 +2,14 @@
 * Further testing of styling
 * Spell checking (Javadoc and code)
 * Implementation of SharedStrings table to reduce the size of generated excel files
-* Adding more features like <strike>joining of cells</strike> Autofilter or hidden cells
+* Adding more features like:
+  * <strike>Joining of cells</strike> (OK, v1.2.0)
+  * Autofilter (<i>WIP</i>)
+  * Hidden cells (<i>WIP</i>)
+  * Selection of cells
+  * Color of worksheet tab
+  * Data validation
+  * ...
 * Consideration: Change numeric types from int, double and float to int double and long
 * Changing of the (intermediate) string based XML generation approach to a pure document approach
 * Keeping library in sync with [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)
