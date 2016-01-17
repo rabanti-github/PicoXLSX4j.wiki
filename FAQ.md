@@ -5,7 +5,7 @@
 **A:** The main purpose of PicoXLSX4j is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  can not carry formatting, formulas or more than one worksheet. The library requires an easy data export.<br>
 
 **Q:** Why should anyone use this library? There are powerful solutions like POI.<br>
-**A:** This library (originally PicoXLSX for C#) was created to provide an exporter for portable programs (e.g. on industrial terminals, test VMs, thin clients, servers). The idea was to create a library with very low requirements to go easy on resources. Other powerful libraries like POI will most likely consume more resources and are probably harder to handle, whereas PicoXLSX4j has very low requirements, provides a small physical library size and is very easy to use (see demo programs).
+**A:** This library (originally [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)) was created to provide an exporter for portable programs (e.g. on industrial terminals, test VMs, thin clients, servers). The idea was to create a library with very low requirements to go easy on resources. Other powerful libraries like POI will most likely consume more resources and are probably harder to handle, whereas PicoXLSX4j has very low requirements, provides a small physical library size and is very easy to use (see demo programs).
 
 **Q:** Why 'Pico'?<br>
 **A:** PicoXLSX4j is designed as (relatively) very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions may be implemented in other, 'bigger' libraries (like 'NanoXLSX4j') in the future.<br>
@@ -41,6 +41,6 @@
 **Q:** What is the easiest way to use PicoXLSX4j?<br>
 **A:** You can use the precompiled library ( PicoXLSX4j.jar) and add it to the lib folder of your Java project. You can also add the .java files directly to your project. Please use refactoring to change the package structure.<br>
 
-**Q:** Is there a difference to [PicoXLSX für C#](https://github.com/rabanti-github/PicoXLSX)?<br>
+**Q:** Is there a difference to [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)?<br>
 **A:** No, except the coding conventions (using getters and setters instead of properties etc.) PicoXLSX4j is a direct and fully functional port of the C# library.<br>
 
