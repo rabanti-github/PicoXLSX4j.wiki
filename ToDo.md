@@ -10,8 +10,8 @@
   * Color of worksheet tab
   * Data validation
   * ...
-* Consideration: Change numeric types from int, double and float to int double and long
-* Changing of the (intermediate) string based XML generation approach to a pure document approach
+* Consideration: Change numeric types from int, double and float to int, double and <b>long</b> (float is already covered by double, but long has a higher range than int)
+* Changing of the (intermediate) string based XML generation approach to a pure document/XML object approach
 * Keeping library in sync with [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)
 * <strike>Port to Java 8</strike> (OK, 13.10.2015)
 * <strike>Better handling of exceptions (too many throws in too many classes at the moment)</strike> (OK, 04.11.2015)
