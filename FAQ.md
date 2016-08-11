@@ -2,7 +2,7 @@
 **A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications.<br>
 
 **Q:** What is the purpose of the library?<br>
-**A:** The main purpose of PicoXLSX4j is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  can not carry formatting, formulas or more than one worksheet. The library requires an easy data export.<br>
+**A:** The main purpose of PicoXLSX4j is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  can not carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
 
 **Q:** Why should anyone use this library? There are powerful solutions like POI.<br>
 **A:** This library (originally [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)) was created to provide an exporter for portable programs (e.g. on industrial terminals, test VMs, thin clients, servers). The idea was to create a library with very low requirements to go easy on resources. Other powerful libraries like POI will most likely consume more resources and are probably harder to handle, whereas PicoXLSX4j has very low requirements, provides a small physical library size and is very easy to use (see demo programs).
@@ -18,7 +18,7 @@
 **A:** No, is is a write-only library. Its main purpose is to provide an easy way to export things to an Excel file.<br>
 
 **Q:** Can PicoXLSX4j also create charts or other elements like shapes or text fields?<br>
-**A:** No, only worksheets with cell values are supported.<br>
+**A:** No, only worksheets with cell values, formatting and several other options are supported.<br>
 
 **Q:** Which data types are supported for the cells?<br>
 **A:** Strings (text), numeric types (integer, double, float), boolean, Date and formulas as strings.<br>
@@ -30,7 +30,7 @@
 **A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters.<br>
 
 **Q:** Is it possible to create more than one worksheet in one workbook?<br>
-**A:** Yes, there is no limitation, except the memory of your system.<br>
+**A:** Yes, there is no limitation, except the memory of your system, respectively limitations by programs like Excel.<br>
 
 **Q:** Can PicoXLSX4j also be used on mobile platforms like Android ?<br>
 **A:** Probably not. A standard JRE is needed. Android apps are written in a Java syntax but uses a different runtime. A port may be possible but not planned yet.<br>
