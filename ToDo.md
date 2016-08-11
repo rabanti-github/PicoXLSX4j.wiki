@@ -6,7 +6,7 @@
   * <strike>Joining of cells</strike> (OK, v1.2.0)
   * <strike>Autofilter</strike> (OK, v1.3.0)
   * <strike>Hidden cells</strike> (OK, v1.3.0)
-  * Selection of cells
+  * <strike>Selection of cells</strike> (OK, v1.4.0)
   * Color of worksheet tab
   * Data validation
   * ...
