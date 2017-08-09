@@ -4,6 +4,9 @@
 **Q:** What is the purpose of the library?<br>
 **A:** The main purpose of PicoXLSX4j is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  can not carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
 
+**Q:** Is there more documentation tan the Wiki and the Readme?<br>
+**A:** Plese see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/PicoXLSX4j/](https://rabanti-github.github.io/PicoXLSX4j/) fo more details<br>
+
 **Q:** Why should anyone use this library? There are powerful solutions like POI.<br>
 **A:** This library (originally [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)) was created to provide an exporter for portable programs (e.g. on industrial terminals, test VMs, thin clients, servers). The idea was to create a library with very low requirements to go easy on resources. Other powerful libraries like POI will most likely consume more resources and are probably harder to handle, whereas PicoXLSX4j has very low requirements, provides a small physical library size and is very easy to use (see demo programs).
 
