@@ -1,4 +1,4 @@
-* Better documentation (Wiki)
+* Better documentation (Wiki) &rarr; <b>[API-Documentation](https://rabanti-github.github.io/PicoXLSX4j/)</b> provided.<br>
 * Further testing of styling
 * Spell checking (Javadoc and code)
 * Implementation of SharedStrings table to reduce the size of generated excel files
