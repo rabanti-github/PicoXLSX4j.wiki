@@ -8,6 +8,8 @@ PicoXLSX is a port of [PicoXLSX for C#](https://github.com/rabanti-github/PicoXL
 * No need for 3rd party libraries
 * Pure usage of standard JRE
 
+See the **[Change Log](https://github.com/rabanti-github/PicoXLSX4j/blob/master/Changelog.md)** for recent updates.
+
 # Requirements
 PicoXLSX4j was created with Java 8 and is fully compatible with Java 7<br>
 The only requirement for developments are a current JDK to develop and JRE to run.
@@ -30,4 +32,4 @@ Place all .java files from the PicoXLSX4j source folder into your project. The f
 ```
 ## Further References
 See the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/PicoXLSX4j/](https://rabanti-github.github.io/PicoXLSX4j/).<br>
-The [Demo class](https://github.com/rabanti-github/PicoXLSX4j/blob/master/src/picoxlsx4j/demo/PicoXLSX4j.java) contains nine simple use cases. You can find also the full documentation in the [Javadoc-Folder](https://github.com/rabanti-github/PicoXLSX4j/tree/master/dist/javadoc) or as Javadoc annotations in the .java files.<br>
+The [Demo class](https://github.com/rabanti-github/PicoXLSX4j/blob/master/src/picoxlsx4j/demo/PicoXLSX4j.java) contains ten simple use cases. You can find also the full documentation in the [Javadoc-Folder](https://github.com/rabanti-github/PicoXLSX4j/tree/master/dist/javadoc) or as Javadoc annotations in the .java files.<br>
