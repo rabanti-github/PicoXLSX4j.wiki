@@ -19,6 +19,19 @@ The only requirement for developments are a current JDK to develop and JRE to ru
 Simply place the PicoXLSX4j.jar into the lib folder of your project and create a library reference to it in your IDE.
 ## As source files
 Place all .java files from the PicoXLSX4j source folder into your project. The folder structure defines the packages. Please use refactoring if you want to relocate the files.
+## Maven ##
+Add the following information to your POM file within the <code>&lt;dependencies&gt;</code> tag:
+```xml
+<dependency>
+    <groupId>ch.rabanti</groupId>
+    <artifactId>picoxlsx4j</artifactId>
+    <version>VERSION NUMBER</version>
+</dependency>
+``` 
+
+**Important:** The **VERSION NUMBER** must be defined (e.g. 2.3.1).
+Please see the version number of Maven Central [![Maven Central](https://maven-badges.herokuapp.com/maven-central/ch.rabanti/picoxlsx4j/badge.svg)](https://maven-badges.herokuapp.com/maven-central/cz.jirutka.rsql/rsql-parser)
+ or check the [Change Log](https://github.com/rabanti-github/PicoXLSX4j/blob/master/Changelog.md) for the most recent version. The keywords ```LATEST```  and ```RELEASE``` are only valid in Maven 2, not 3 and newer. 
 
 # Usage
 ## Quick Start (shortened syntax)
