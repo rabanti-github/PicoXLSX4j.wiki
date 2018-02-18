@@ -8,7 +8,7 @@
 **A:** Plese see the full <b>API-Documentation</b> at: [https://rabanti-github.github.io/PicoXLSX4j/](https://rabanti-github.github.io/PicoXLSX4j/) fo more details<br>
 
 **Q:** Why should anyone use this library? There are powerful solutions like POI.<br>
-**A:** This library (originally [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)) was created to provide an exporter for portable programs (e.g. on industrial terminals, test VMs, thin clients, servers). The idea was to create a library with very low requirements to go easy on resources. Other powerful libraries like POI will most likely consume more resources and are probably harder to handle, whereas PicoXLSX4j has very low requirements, provides a small physical library size and is very easy to use (see demo programs).
+**A:** This library (originally [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)) was created to provide an exporter for portable programs (e.g. on industrial terminals, test VMs, thin clients, servers). The idea was to create a library with very low requirements to go easy on resources. Other powerful libraries like POI will most likely consume more resources, have various dependencies and are probably harder to handle, whereas PicoXLSX4j has very low requirements, provides a small physical library size and is very easy to use (see demo programs).
 
 **Q:** Why 'Pico'?<br>
 **A:** PicoXLSX4j is designed as (relatively) very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions may be implemented in other, 'bigger' libraries (like 'NanoXLSX4j') in the future.<br>
@@ -42,7 +42,7 @@
 **A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or more easy yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
 
 **Q:** What is the easiest way to use PicoXLSX4j?<br>
-**A:** You can use the precompiled library ( PicoXLSX4j.jar) and add it to the lib folder of your Java project. You can also add the .java files directly to your project. Please use refactoring to change the package structure.<br>
+**A:** You can use the precompiled library ( PicoXLSX4j-_[version number]_.jar) and add it to the lib folder of your Java project. You can also add the .java files directly to your project. Please use refactoring to change the package structure.<br>If you work with Maven or another tool that can handle Maven repositores, you can define PicoXLSX4j as dependency (group ID: ch.rabanti, artifact ID: picoxlsx4j)<br>
 
 **Q:** Is there a difference to [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)?<br>
 **A:** No, except the coding conventions (using getters and setters instead of properties etc.) PicoXLSX4j is a direct and fully functional port of the C# library.<br>
