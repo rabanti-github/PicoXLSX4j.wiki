@@ -40,7 +40,7 @@ Please see the version number of Maven Central [![Maven Central](https://maven-b
  workbook.WS.value("Some Data");                                        // Add cell A1
  workbook.WS.formula("=A1");                                            // Add formula to cell B1
  workbook.WS.down();                                                    // Go to row 2
- workbook.WS.value(new Date(), BasicStyles.Bold());                     // Add formated value to cell A2
+ workbook.WS.value(new Date(), BasicStyles.Bold());                     // Add formatted value to cell A2
  try{
    workbook.save();                                                     // Save the workbook as myWorkbook.xlsx
  } catch (Exception ex) {}
