@@ -1,5 +1,5 @@
 **Q:** Is PicoXLSX4j free?<br>
-**A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications.<br>
+**A:** Yes, it is absolutely free under the MIT license. You can use the library also for commercial applications. There is also no Pro-version. You get all the features for free.<br>
 
 **Q:** What is the purpose of the library?<br>
 **A:** The main purpose of PicoXLSX4j is to export data from your application to excel files. Exports are often a requirement in many programs. But Text or CSV  cannot carry formatting, formulas or more than one worksheet. The library provides an easy data export.<br>
@@ -24,10 +24,10 @@
 **A:** No, only worksheets with cell values, formatting and several other options are supported.<br>
 
 **Q:** Which data types are supported for the cells?<br>
-**A:** Strings (text), numeric types (integer, long, double, float), boolean, Date and formulas as strings.<br>
+**A:** Strings (text), numeric types (integer, long, double, float, byte, short and BigDecimal), boolean, Date and formulas as strings.<br>
 
 **Q:** Can cells be formatted?<br>
-**A:** Yes. Styling is supported but not fully tested yet. But basic styles like bold text, cell borders, text alignment, number formats and background colors are implemented and tested.<br>
+**A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment.<br>
 
 **Q:** Are Unicode characters as cell value supported?<br>
 **A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters.<br>
@@ -42,8 +42,8 @@
 **A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
 
 **Q:** What is the easiest way to use PicoXLSX4j?<br>
-**A:** You can use the precompiled library ( PicoXLSX4j-_[version number]_.jar) and add it to the lib folder of your Java project. You can also add the .java files directly to your project. Please use refactoring to change the package structure.<br>If you work with Maven or another tool that can handle Maven repositories, you can define PicoXLSX4j as dependency (group ID: ch.rabanti, artifact ID: picoxlsx4j)<br>
+**A:** The easiest way is to use Maven or Gradle. Simply add PicoXLSX4j as dependency to your POM or Gradle file. <strike>You can use the precompiled library ( PicoXLSX4j-_[version number]_.jar) and add it to the lib folder of your Java project. You can also add the .java files directly to your project. Please use refactoring to change the package structure.<br>If you work with Maven or another tool that can handle Maven repositories, you can define PicoXLSX4j as dependency (group ID: ch.rabanti, artifact ID: picoxlsx4j)</strike><br>
 
 **Q:** Is there a difference to [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)?<br>
-**A:** No, except the coding conventions (using getters and setters instead of properties etc.) PicoXLSX4j is a direct and fully functional port of the C# library.<br>
+**A:** No, except the coding conventions (using getters and setters instead of properties etc.) and some changes due to specialities/limitations of Java. PicoXLSX4j is a direct and fully functional port of the C# library. This means that the API of PicoXLSX and PicoXLSX4j have the exact same functional scope.<br>
 
