@@ -30,7 +30,7 @@
 **A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment.<br>
 
 **Q:** Are Unicode characters as cell value supported?<br>
-**A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters.<br>
+**A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters, as well as special characters from German and French.<br>
 
 **Q:** Is it possible to create more than one worksheet in one workbook?<br>
 **A:** Yes, there is no limitation, except the memory of your system, respectively limitations by programs like Excel.<br>
