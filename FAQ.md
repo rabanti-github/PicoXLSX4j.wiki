@@ -39,7 +39,7 @@
 **A:** Probably not. A standard JRE is needed. Android apps are written in a Java syntax but uses a different runtime. A port may be possible but not planned yet.<br>
 
 **Q:** Is it possible to use the standard Excel formulas?<br>
-**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file. Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
+**A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file using a tool like [Media-Extractor](https://github.com/rabanti-github/Media-Extractor). Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
 
 **Q:** What is the easiest way to use PicoXLSX4j?<br>
 **A:** The easiest way is to use Maven or Gradle. Simply add PicoXLSX4j as dependency to your POM or Gradle file. <strike>You can use the precompiled library ( PicoXLSX4j-_[version number]_.jar) and add it to the lib folder of your Java project. You can also add the .java files directly to your project. Please use refactoring to change the package structure.<br>If you work with Maven or another tool that can handle Maven repositories, you can define PicoXLSX4j as dependency (group ID: ch.rabanti, artifact ID: picoxlsx4j)</strike><br>
