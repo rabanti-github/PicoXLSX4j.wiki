@@ -27,16 +27,16 @@
 **A:** Strings (text), numeric types (integer, long, double, float, byte, short and BigDecimal), boolean, Date and formulas as strings.<br>
 
 **Q:** Can cells be formatted?<br>
-**A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment.<br>
+**A:** Yes. Styling is supported and basic styles like bold text, cell borders, text alignment, number formats and background colors are easy to call (BasicStyles class). However, there is a big variety of style combinations. It may be rather complicated to define very specific styles, like custom fonts in combination with gridlines, background colors and text alignment. Appending style information (.append(...)) can help to manage complex styles easier.<br>
 
 **Q:** Are Unicode characters as cell value supported?<br>
 **A:** Yes, the library supports UTF-8 and was tested with Japanese and Chinese characters, as well as special characters from German and French.<br>
 
 **Q:** Is it possible to create more than one worksheet in one workbook?<br>
-**A:** Yes, there is no limitation, except the memory of your system, respectively limitations by programs like Excel.<br>
+**A:** Yes, there is no limitation, except the memory of your system, respectively limitations by programs like Excel. Keep also in mind that there are other limitations of Excel, like a maximum row number of 1048576 and a maximum column number of 16384.<br>
 
 **Q:** Can PicoXLSX4j also be used on mobile platforms like Android ?<br>
-**A:** Probably not. A standard JRE is needed. Android apps are written in a Java syntax but uses a different runtime. A port may be possible but not planned yet.<br>
+**A:** Probably not. A standard JRE is necessary. Android apps are written in a Java syntax but uses a different runtime. A port may be possible but not planned yet.<br>
 
 **Q:** Is it possible to use the standard Excel formulas?<br>
 **A:** No, unfortunately another syntax is used in OOXML. For example FLOOR is called ROUNDDOWN. The syntax can be looked up in the OOXML documentation or easier yet, when opening an excel file with the desired formula as ZIP file using a tool like [Media-Extractor](https://github.com/rabanti-github/Media-Extractor). Then you can look into the file \xl\worksheets\sheet1.xml (if you took the formula in the first worksheet).<br>
