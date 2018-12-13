@@ -11,7 +11,7 @@
 **A:** This library (originally [PicoXLSX for C#](https://github.com/rabanti-github/PicoXLSX)) was created to provide an exporter for portable programs (e.g. on industrial terminals, test VMs, thin clients, servers). The idea was to create a library with very low requirements to go easy on resources. Other powerful libraries like POI will most likely consume more resources, have various dependencies and are probably harder to handle, whereas PicoXLSX4j has very low requirements, provides a small physical library size and is very easy to use (see demo programs).
 
 **Q:** Why 'Pico'?<br>
-**A:** PicoXLSX4j is designed as (relatively) very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions may be implemented in other, 'bigger' libraries (like 'NanoXLSX4j') in the future.<br>
+**A:** PicoXLSX4j is designed as (relatively) very small library. There are also many limitations like the lack of diagrams or the capability of reading XLSX files. However, such functions are <strike>may be</strike> implemented in other, 'bigger' libraries (like [NanoXLSX4j](https://github.com/rabanti-github/NanoXLSX4j)) <strike>in the future</strike>.<br>
 
 
 **Q:** Does PicoXLSX4j need an installation of Excel or other (JAR-)libraries to create XLSX files?<br>
